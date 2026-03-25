@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Le Ciel Hair Salon | Carlton Melbourne | Perm, Colour & Styling</title>
+<meta name="description" content="Le Ciel Hair Salon — Carlton's most loved hairdresser with 4.9★ and 1,559 reviews. Expert perms, bleach, colour and cuts. Book online via Fresha or call today.">
+<meta name="keywords" content="Le Ciel hair salon Melbourne, hair salon Carlton, Korean perm Melbourne, bleach highlights Carlton, best hairdresser Melbourne, hair colour Carlton VIC">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://lecielhairsalon.com.au">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HairSalon","name":"Le Ciel Hair Salon","address":{"@type":"PostalAddress","streetAddress":"259 Queensberry St","addressLocality":"Carlton","addressRegion":"VIC","postalCode":"3053","addressCountry":"AU"},"telephone":"+61449705547","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"1559"},"openingHours":["Mo-Sa 09:00-19:00"],"priceRange":"$$"}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#0A0F0D;
+  --forest:#1B3A2D;
+  --sage:#4A7A5E;
+  --mint:#A8C5B4;
+  --paper:#F5F3EE;
+  --warm:#EDE8DF;
+  --gold:#C9A96E;
+  --gold-l:#E2C99A;
+  --text:#1A2420;
+  --muted:#6B7D76;
+  --border:#D4DDD8;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Outfit',sans-serif;background:var(--paper);color:var(--text);overflow-x:hidden;cursor:none}
+
+/* CURSOR */
+.cur{width:8px;height:8px;background:var(--gold);border-radius:50%;position:fixed;pointer-events:none;z-index:9999;transform:translate(-50%,-50%)}
+.cur-r{width:34px;height:34px;border:1px solid rgba(201,169,110,0.45);border-radius:50%;position:fixed;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:transform .3s ease,width .2s,height .2s}
+
+/* NAV */
+nav{position:fixed;top:0;width:100%;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:28px 56px;transition:all .4s}
+nav.sc{background:rgba(245,243,238,0.97);backdrop-filter:blur(20px);padding:16px 56px;border-bottom:1px solid var(--border)}
+.n-logo{font-family:'Fraunces',serif;font-size:20px;font-weight:300;letter-spacing:3px;color:var(--paper);transition:color .4s}
+nav.sc .n-logo{color:var(--ink)}
+.n-links{display:flex;gap:36px;list-style:none}
+.n-links a{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;font-weight:500;text-decoration:none;color:rgba(245,243,238,.65);transition:color .2s}
+nav.sc .n-links a{color:var(--muted)}
+.n-links a:hover{color:var(--gold-l)!important}
+nav.sc .n-links a:hover{color:var(--sage)!important}
+.n-cta{font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:500;padding:10px 26px;background:var(--gold);color:var(--ink);text-decoration:none;transition:all .3s;border-radius:1px}
+.n-cta:hover{background:var(--gold-l)}
+.n-ham{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;background:none;border:none}
+.n-ham span{display:block;width:22px;height:1.5px;background:var(--paper);transition:all .3s}
+nav.sc .n-ham span{background:var(--ink)}
+.n-ham.open span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
+.n-ham.open span:nth-child(2){opacity:0}
+.n-ham.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
+
+/* MOBILE MENU */
+.mob-menu{display:none;position:fixed;inset:0;z-index:99;background:var(--ink);flex-direction:column;align-items:center;justify-content:center;gap:28px}
+.mob-menu.open{display:flex}
+.mob-menu a{font-family:'Fraunces',serif;font-size:42px;font-weight:300;color:var(--paper);text-decoration:none;font-style:italic;transition:color .2s}
+.mob-menu a:hover{color:var(--gold-l)}
+.mob-btns{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap;justify-content:center}
+.mob-btns a{font-family:'Outfit',sans-serif;font-size:12px!important;font-weight:500!important;letter-spacing:1.5px;text-transform:uppercase;padding:12px 24px;border-radius:50px}
+.m-call{background:var(--sage);color:white!important}
+.m-wa{background:#25D366;color:white!important}
+
+/* HERO — split layout */
+.hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;background:var(--ink);position:relative;overflow:hidden}
+.hero-left{display:flex;flex-direction:column;justify-content:flex-end;padding:120px 48px 80px 56px;position:relative;z-index:2}
+.hero-img {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 855px;
+  height: 1000px;
+  opacity: 0.15; /* transparent */
+  z-index: 0;
+  pointer-events: none;
+}
+.hero-right-panel{background:var(--forest);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.hero-right-panel::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(201,169,110,.04) 0px,rgba(201,169,110,.04) 1px,transparent 1px,transparent 48px)}
+.hero-big-letter{font-family:'Fraunces',serif;font-size:280px;font-weight:700;line-height:1;color:rgba(255,255,255,.04);position:absolute;bottom:-20px;right:-20px;user-select:none;font-style:italic}
+.hero-stats-panel{position:relative;z-index:2;display:flex;flex-direction:column;gap:0;width:100%;padding:80px 48px}
+.h-stat{padding:28px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.h-stat:last-child{border:none}
+.h-stat-n{font-family:'Fraunces',serif;font-size:52px;font-weight:300;color:var(--paper);line-height:1}
+.h-stat-l{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,.3);margin-top:6px}
+.hero-tag{display:flex;align-items:center;gap:14px;margin-bottom:32px;animation:fu .9s .2s both}
+.hero-tag-dash{width:32px;height:1px;background:var(--gold)}
+.hero-tag span{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);font-weight:500}
+.hero h1{font-family:'Fraunces',serif;font-size:clamp(52px,7vw,88px);font-weight:300;line-height:.95;color:var(--paper);margin-bottom:32px;animation:fu .9s .3s both}
+.hero h1 i{display:block;font-style:italic;color:var(--mint)}
+.hero-p{font-size:15px;color:rgba(245,243,238,.45);line-height:1.9;max-width:380px;font-weight:300;margin-bottom:48px;animation:fu .9s .45s both}
+.hero-actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap;animation:fu .9s .6s both}
+.h-btn{padding:15px 36px;background:var(--gold);color:var(--ink);text-decoration:none;font-size:11px;font-weight:500;letter-spacing:2px;text-transform:uppercase;transition:all .3s;border-radius:1px}
+.h-btn:hover{background:var(--gold-l);transform:translateY(-2px)}
+.h-link{font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:500;color:rgba(245,243,238,.4);text-decoration:none;display:flex;align-items:center;gap:8px;transition:color .2s}
+.h-link:hover{color:var(--mint)}
+@keyframes fu{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+
+/* TICKER */
+.ticker{background:var(--gold);padding:12px 0;overflow:hidden}
+.ticker-track{display:flex;gap:52px;width:max-content;animation:tick 20s linear infinite}
+.t-item{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--ink);font-weight:500;white-space:nowrap;display:flex;align-items:center;gap:20px}
+.t-dot{width:3px;height:3px;background:rgba(10,15,13,.3);border-radius:50%}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* ABOUT — asymmetric */
+.about-wrap{padding:120px 56px;max-width:1300px;margin:0 auto}
+.about-grid{display:grid;grid-template-columns:5fr 4fr;gap:80px;align-items:start}
+.about-left{}
+.a-label{display:flex;align-items:center;gap:12px;margin-bottom:20px}
+.a-label-bar{width:24px;height:1px;background:var(--sage)}
+.a-label span{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--sage);font-weight:500}
+.about-left h2{font-family:'Fraunces',serif;font-size:clamp(40px,5vw,64px);font-weight:300;line-height:1;margin-bottom:28px}
+.about-left h2 em{font-style:italic;color:var(--sage)}
+.about-left p{font-size:15px;color:var(--muted);line-height:1.9;font-weight:300;margin-bottom:18px}
+.about-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.a-tag{padding:7px 16px;border:1px solid var(--border);font-size:12px;color:var(--muted);border-radius:50px;font-weight:400;letter-spacing:.3px;transition:all .2s}
+.a-tag:hover{border-color:var(--sage);color:var(--sage);background:rgba(74,122,94,.05)}
+.about-right{display:flex;flex-direction:column;gap:16px;padding-top:80px}
+.a-card{background:var(--ink);padding:32px;border-radius:2px;position:relative;overflow:hidden}
+.a-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--gold)}
+.a-card-num{font-family:'Fraunces',serif;font-size:44px;font-weight:300;color:var(--paper);line-height:1}
+.a-card-label{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:rgba(245,243,238,.35);margin-top:6px}
+.a-card-note{font-size:13px;color:rgba(245,243,238,.5);margin-top:8px;font-weight:300;line-height:1.6}
+.a-card.light{background:var(--warm);border:1px solid var(--border)}
+.a-card.light .a-card-num{color:var(--ink)}
+.a-card.light .a-card-label{color:var(--muted)}
+.a-card.light .a-card-note{color:var(--muted)}
+.a-card.light::after{background:var(--sage)}
+
+/* SERVICES — horizontal scroll feel, 2-col grid */
+.svcs-wrap{background:var(--forest);padding:120px 56px}
+.svcs-inner{max-width:1300px;margin:0 auto}
+.svcs-top{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:64px}
+.svcs-wrap .a-label-bar{background:var(--mint)}
+.svcs-wrap .a-label span{color:var(--mint)}
+.svcs-wrap h2{font-family:'Fraunces',serif;font-size:clamp(36px,5vw,60px);font-weight:300;color:var(--paper);line-height:1}
+.svcs-wrap h2 em{font-style:italic;color:var(--gold-l)}
+.svcs-note{font-size:13px;color:rgba(245,243,238,.3);max-width:200px;text-align:right;line-height:1.7;font-weight:300}
+.svcs-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(255,255,255,.05)}
+.svc-item{background:var(--forest);padding:44px 40px;position:relative;transition:background .3s;display:flex;flex-direction:column}
+.svc-item:hover{background:#1f4435}
+.svc-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:16px}
+.svc-name{font-family:'Fraunces',serif;font-size:24px;font-weight:300;color:var(--paper);line-height:1.1}
+.svc-price{font-size:13px;color:var(--gold-l);font-weight:500;white-space:nowrap;margin-left:16px;padding-top:4px}
+.svc-desc{font-size:13px;color:rgba(245,243,238,.38);line-height:1.8;font-weight:300;flex:1}
+.svc-foot{display:flex;align-items:center;justify-content:space-between;margin-top:20px}
+.svc-tag{font-size:9px;letter-spacing:2.5px;text-transform:uppercase;padding:3px 12px;border:1px solid rgba(201,169,110,.25);color:var(--gold);border-radius:20px}
+.svc-reviews{font-size:11px;color:rgba(245,243,238,.25)}
+
+/* REVIEWS — staggered masonry feel */
+.revs-wrap{padding:120px 56px;background:var(--paper)}
+.revs-inner{max-width:1300px;margin:0 auto}
+.revs-head{margin-bottom:72px}
+.revs-head h2{font-family:'Fraunces',serif;font-size:clamp(36px,5vw,60px);font-weight:300;line-height:1}
+.revs-head h2 em{font-style:italic;color:var(--sage)}
+.revs-meta{display:flex;align-items:center;gap:20px;margin-top:16px}
+.rev-stars-big{color:var(--gold);font-size:20px;letter-spacing:2px}
+.rev-total{font-size:13px;color:var(--muted)}
+.revs-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:20px;align-items:start}
+.rev-item{padding:36px;border:1px solid var(--border);border-radius:2px;background:var(--warm);transition:transform .2s,box-shadow .2s}
+.rev-item:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(27,58,45,.08)}
+.rev-item.big{background:var(--forest);border-color:var(--forest)}
+.rev-item.big .rev-text{color:rgba(245,243,238,.65)}
+.rev-item.big .rev-author{color:var(--paper)}
+.rev-item.big .rev-date{color:rgba(245,243,238,.3)}
+.rev-item.big .r-stars{color:var(--gold-l)}
+.rev-q{font-family:'Fraunces',serif;font-size:56px;line-height:.5;color:var(--gold);margin-bottom:18px;font-style:italic}
+.rev-item.big .rev-q{color:var(--gold-l)}
+.r-stars{color:var(--gold);font-size:11px;letter-spacing:2px;margin-bottom:12px}
+.rev-text{font-size:14px;color:var(--muted);line-height:1.8;font-weight:300;font-style:italic;margin-bottom:20px}
+.rev-author{font-size:13px;font-weight:500}
+.rev-date{font-size:11px;color:var(--muted);margin-top:2px}
+
+/* BOOKING — full width split */
+.book-wrap{background:var(--ink);padding:120px 56px}
+.book-inner{max-width:1300px;margin:0 auto;display:grid;grid-template-columns:1fr 1.2fr;gap:100px;align-items:start}
+.book-wrap .a-label-bar{background:var(--gold)}
+.book-wrap .a-label span{color:var(--gold)}
+.book-wrap h2{font-family:'Fraunces',serif;font-size:clamp(36px,4vw,56px);font-weight:300;color:var(--paper);line-height:1.05;margin-bottom:20px}
+.book-wrap h2 em{font-style:italic;color:var(--gold-l)}
+.book-desc{font-size:15px;color:rgba(245,243,238,.4);line-height:1.9;font-weight:300;margin-bottom:40px}
+.c-items{display:flex;flex-direction:column;gap:20px}
+.c-item{display:flex;gap:16px;align-items:flex-start}
+.c-icon{width:42px;height:42px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0;border-radius:1px}
+.c-lbl{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:4px}
+.c-val{font-size:14px;color:rgba(245,243,238,.55);font-weight:300}
+.c-val a{color:rgba(245,243,238,.55);text-decoration:none;transition:color .2s}
+.c-val a:hover{color:var(--gold-l)}
+.fresha-btn{display:inline-flex;align-items:center;gap:10px;margin-top:32px;padding:14px 30px;background:var(--gold);color:var(--ink);text-decoration:none;font-size:11px;font-weight:500;letter-spacing:2px;text-transform:uppercase;border-radius:1px;transition:all .2s}
+.fresha-btn:hover{background:var(--gold-l);transform:translateY(-2px)}
+
+/* FORM */
+.f-card{background:var(--paper);padding:48px;border-radius:2px}
+.f-card h3{font-family:'Fraunces',serif;font-size:32px;font-weight:300;margin-bottom:6px}
+.f-card h3 em{font-style:italic;color:var(--sage)}
+.f-sub{font-size:13px;color:var(--muted);margin-bottom:32px;line-height:1.6}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fg{margin-bottom:16px}
+.fg label{display:block;font-size:10px;font-weight:500;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted);margin-bottom:7px}
+.fg input,.fg select,.fg textarea{width:100%;padding:13px 15px;border:1px solid var(--border);background:var(--warm);font-family:'Outfit',sans-serif;font-size:14px;color:var(--text);outline:none;transition:border-color .2s,box-shadow .2s;border-radius:1px;font-weight:300}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--sage);box-shadow:0 0 0 3px rgba(74,122,94,.1)}
+.fg textarea{resize:vertical;min-height:88px}
+.f-submit{width:100%;padding:15px;background:var(--sage);color:white;border:none;cursor:pointer;font-family:'Outfit',sans-serif;font-size:11px;font-weight:500;letter-spacing:2.5px;text-transform:uppercase;transition:all .3s;border-radius:1px}
+.f-submit:hover{background:var(--forest);transform:translateY(-1px)}
+.f-ok{display:none;margin-top:14px;padding:14px;background:rgba(74,122,94,.1);border:1px solid var(--sage);text-align:center;font-size:14px;color:var(--sage);font-weight:500}
+
+/* LOCATION */
+.loc-wrap{padding:0 56px 120px;background:var(--paper)}
+.loc-inner{max-width:1300px;margin:0 auto;display:grid;grid-template-columns:1fr 1.1fr;gap:80px;align-items:start}
+.loc-wrap h2{font-family:'Fraunces',serif;font-size:48px;font-weight:300;margin-bottom:36px}
+.loc-wrap h2 em{font-style:italic;color:var(--sage)}
+.h-list{display:flex;flex-direction:column;margin-bottom:32px}
+.h-row{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--border);font-size:14px}
+.h-row .d{color:var(--muted);font-weight:300}
+.h-row .t{font-weight:500}
+.h-row.hl .d,.h-row.hl .t{color:var(--sage);font-weight:500}
+.map-box{position:relative;border-radius:2px;overflow:hidden;border:1px solid var(--border);aspect-ratio:4/3;background:var(--warm)}
+.map-box iframe{width:100%;height:100%;border:0;display:block;min-height:320px}
+.map-open{position:absolute;bottom:12px;right:12px;display:inline-flex;align-items:center;gap:6px;background:white;color:var(--text);padding:8px 14px;border-radius:4px;font-size:12px;font-weight:500;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.12);border:1px solid var(--border);transition:all .2s}
+.map-open:hover{background:var(--sage);color:white;border-color:var(--sage)}
+.map-fb{display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;height:100%;min-height:280px;padding:24px}
+.map-fb p{font-size:14px;color:var(--muted);text-align:center;line-height:1.6}
+
+/* FOOTER */
+footer{background:var(--forest);padding:80px 56px 40px}
+.ft{max-width:1300px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:80px;padding-bottom:56px;border-bottom:1px solid rgba(255,255,255,.08)}
+.f-logo{font-family:'Fraunces',serif;font-size:22px;font-weight:300;color:var(--paper);letter-spacing:2px;margin-bottom:14px;font-style:italic}
+.f-desc{font-size:13px;color:rgba(245,243,238,.28);line-height:1.8;font-weight:300}
+.f-h{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold-l);font-weight:500;margin-bottom:20px}
+.f-links{list-style:none;display:flex;flex-direction:column;gap:10px}
+.f-links a{font-size:13px;color:rgba(245,243,238,.35);text-decoration:none;font-weight:300;transition:color .2s}
+.f-links a:hover{color:var(--mint)}
+.fb{max-width:1300px;margin:28px auto 0;display:flex;justify-content:space-between;align-items:center}
+.fc{font-size:12px;color:rgba(245,243,238,.18)}
+.fs{font-size:11px;color:rgba(245,243,238,.08)}
+
+/* FLOATING BUTTONS */
+.wa-btn{position:fixed;bottom:28px;right:24px;z-index:999;display:flex;align-items:center;gap:11px;background:#25D366;color:white;padding:13px 20px 13px 16px;border-radius:50px;box-shadow:0 6px 24px rgba(37,211,102,.4);text-decoration:none;font-size:13px;font-weight:500;animation:popIn .5s 1.5s both,wap 2.5s 3s infinite;transition:transform .2s,box-shadow .2s}
+.wa-btn:hover{transform:translateY(-3px);box-shadow:0 10px 32px rgba(37,211,102,.55);color:white}
+.wa-ico{width:20px;height:20px;flex-shrink:0}
+.wa-btn .ws{font-size:10px;opacity:.8;display:block;font-weight:400}
+.call-btn{position:fixed;bottom:28px;left:24px;z-index:999;display:flex;align-items:center;gap:11px;background:var(--ink);color:white;padding:13px 20px 13px 16px;border-radius:50px;box-shadow:0 6px 24px rgba(0,0,0,.25);text-decoration:none;font-size:13px;font-weight:500;animation:popIn .5s 1.8s both;transition:transform .2s,background .2s,box-shadow .2s;border:1px solid rgba(255,255,255,.08)}
+.call-btn:hover{background:var(--sage);transform:translateY(-3px);box-shadow:0 10px 32px rgba(74,122,94,.4);color:white}
+.call-ico{width:19px;height:19px;flex-shrink:0}
+.call-btn .cs{font-size:10px;opacity:.6;display:block;font-weight:400}
+@keyframes popIn{from{opacity:0;transform:translateY(16px) scale(.85)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes wap{0%,100%{box-shadow:0 6px 24px rgba(37,211,102,.4)}50%{box-shadow:0 6px 32px rgba(37,211,102,.65)}}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  nav{padding:18px 20px}
+  nav.sc{padding:14px 20px}
+  .n-links,.n-cta{display:none}
+  .n-ham{display:flex}
+  .hero{grid-template-columns:1fr;min-height:auto}
+  .hero-left{padding:100px 20px 60px}
+  .hero-right-panel{display:none}
+  .hero h1{font-size:52px}
+  .hero-actions{flex-direction:column;align-items:flex-start;gap:16px}
+  .about-wrap{padding:80px 20px}
+  .about-grid{grid-template-columns:1fr;gap:48px}
+  .about-right{padding-top:0;flex-direction:row;flex-wrap:wrap}
+  .a-card{flex:1;min-width:140px}
+  .svcs-wrap{padding:80px 20px}
+  .svcs-top{flex-direction:column;gap:16px}
+  .svcs-note{text-align:left;max-width:100%}
+  .svcs-grid{grid-template-columns:1fr}
+  .revs-wrap{padding:80px 20px}
+  .revs-grid{grid-template-columns:1fr}
+  .book-wrap{padding:80px 20px}
+  .book-inner{grid-template-columns:1fr;gap:48px}
+  .f-card{padding:28px 20px}
+  .f-row{grid-template-columns:1fr}
+  .loc-wrap{padding:0 20px 80px}
+  .loc-inner{grid-template-columns:1fr;gap:40px}
+  footer{padding:56px 20px 36px}
+  .ft{grid-template-columns:1fr;gap:36px}
+  .fb{flex-direction:column;gap:6px;text-align:center}
+  .wa-btn,.call-btn{bottom:18px;padding:11px 16px 11px 14px;font-size:12px}
+  .wa-btn{right:14px}
+  .call-btn{left:14px}
+  .wa-btn .ws,.call-btn .cs{display:none}
+}
+@media(max-width:480px){
+  .hero h1{font-size:40px}
+  .hero-left{padding:90px 16px 52px}
+  .about-wrap,.revs-wrap,.book-wrap{padding-left:16px;padding-right:16px}
+  .svcs-wrap{padding-left:16px;padding-right:16px}
+  .loc-wrap{padding-left:16px;padding-right:16px;padding-bottom:64px}
+  footer{padding:44px 16px 28px}
+  .svc-item{padding:32px 24px}
+  .rev-item{padding:26px 20px}
+}
+</style>
+</head>
+<body>
+
+<!-- Call Float -->
+<a class="call-btn" href="tel:+61449705547" onclick="window.location.href='tel:+61449705547';return false;">
+  <svg class="call-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+  <div>Call Now<span class="cs">+61 449 705 547</span></div>
+</a>
+
+<!-- WhatsApp Float -->
+<a class="wa-btn" href="https://wa.me/61449705547?text=Hi%20Le%20Ciel!%20%F0%9F%92%9A%20I%20found%20your%20salon%20online%20and%20I%27d%20love%20to%20book%20an%20appointment.%20Could%20you%20please%20let%20me%20know%20your%20availability%3F%20Thank%20you!" target="_blank">
+  <svg class="wa-ico" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+  <div>WhatsApp<span class="ws">Usually replies in minutes</span></div>
+</a>
+
+<!-- Mobile Menu -->
+<div class="mob-menu" id="mobMenu">
+  <a href="#about" onclick="closeMenu()">About</a>
+  <a href="#services" onclick="closeMenu()">Services</a>
+  <a href="#reviews" onclick="closeMenu()">Reviews</a>
+  <a href="#booking" onclick="closeMenu()">Book</a>
+  <div class="mob-btns">
+    <a class="m-call" href="tel:+61449705547" onclick="window.location.href='tel:+61449705547'">📞 Call</a>
+    <a class="m-wa" href="https://wa.me/61449705547?text=Hi%20Le%20Ciel!%20I%27d%20love%20to%20book%20an%20appointment." target="_blank">💬 WhatsApp</a>
+  </div>
+</div>
+
+<!-- Cursor -->
+<div class="cur" id="cur"></div>
+<div class="cur-r" id="curR"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="n-logo">Le Ciel</div>
+  <ul class="n-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#booking">Book</a></li>
+  </ul>
+  <a href="#booking" class="n-cta">Book Now</a>
+  <button class="n-ham" id="ham" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-left">
+     <img src="image.png" class="hero-img" alt="hero image">
+    <div class="hero-tag">
+      <div class="hero-tag-dash"></div>
+      <span>Carlton, Melbourne · Est. Hair Artistry</span>
+    </div>
+    <h1>Le Ciel<i>Hair Salon</i></h1>
+    <p class="hero-p">Melbourne's most reviewed salon. Expert perms, colour transformations and precision cuts — by a team that truly cares about your hair.</p>
+    <div class="hero-actions">
+      <a href="#booking" class="h-btn">Book Appointment</a>
+      <a href="https://fresha.com" target="_blank" class="h-link">
+        Book via Fresha
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="hero-right-panel">
+    <div class="hero-big-letter">LC</div>
+    <div class="hero-stats-panel">
+      <div class="h-stat"><div class="h-stat-n">4.9★</div><div class="h-stat-l">Google Rating</div></div>
+      <div class="h-stat"><div class="h-stat-n">1,559</div><div class="h-stat-l">Reviews</div></div>
+      <div class="h-stat"><div class="h-stat-n">#1</div><div class="h-stat-l">Carlton Salon</div></div>
+      <div class="h-stat"><div class="h-stat-n">24/7</div><div class="h-stat-l">Online Booking</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-track">
+    <div class="t-item">Korean Perm<div class="t-dot"></div></div>
+    <div class="t-item">Hair Colour<div class="t-dot"></div></div>
+    <div class="t-item">Bleach & Highlights<div class="t-dot"></div></div>
+    <div class="t-item">4.9★ · 1,559 Reviews<div class="t-dot"></div></div>
+    <div class="t-item">Carlton Melbourne<div class="t-dot"></div></div>
+    <div class="t-item">Book via Fresha<div class="t-dot"></div></div>
+    <div class="t-item">Fringe Perm<div class="t-dot"></div></div>
+    <div class="t-item">Korean Perm<div class="t-dot"></div></div>
+    <div class="t-item">Hair Colour<div class="t-dot"></div></div>
+    <div class="t-item">Bleach & Highlights<div class="t-dot"></div></div>
+    <div class="t-item">4.9★ · 1,559 Reviews<div class="t-dot"></div></div>
+    <div class="t-item">Carlton Melbourne<div class="t-dot"></div></div>
+    <div class="t-item">Book via Fresha<div class="t-dot"></div></div>
+    <div class="t-item">Fringe Perm<div class="t-dot"></div></div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-wrap">
+    <div class="about-grid">
+      <div class="about-left">
+        <div class="a-label"><div class="a-label-bar"></div><span>About Le Ciel</span></div>
+        <h2>Carlton's most <em>loved</em> salon.</h2>
+        <p>Le Ciel is Carlton's destination for expert hair transformations. With over 1,500 five-star reviews, our team of skilled stylists deliver consistent, beautiful results — every single time.</p>
+        <p>From bouncy Korean perms and vibrant colour to precision cuts and intensive treatments, we tailor every service to your unique hair and lifestyle. Walk in. Transform. Walk out confident.</p>
+        <div class="about-tags">
+          <span class="a-tag">Korean Perm Specialists</span>
+          <span class="a-tag">Bleach & Colour Experts</span>
+          <span class="a-tag">Healthy Hair Focus</span>
+          <span class="a-tag">Comfy Great Vibes</span>
+          <span class="a-tag">All Hair Types</span>
+          <span class="a-tag">Book via Fresha</span>
+        </div>
+      </div>
+      <div class="about-right">
+        <div class="a-card">
+          <div class="a-card-num">1,559</div>
+          <div class="a-card-label">Google Reviews</div>
+          <div class="a-card-note">Melbourne's most reviewed hair salon in Carlton</div>
+        </div>
+        <div class="a-card light">
+          <div class="a-card-num">4.9★</div>
+          <div class="a-card-label">Average Rating</div>
+          <div class="a-card-note">Consistent excellence across every service</div>
+        </div>
+        <div class="a-card">
+          <div class="a-card-num">259</div>
+          <div class="a-card-label">Queensberry St</div>
+          <div class="a-card-note">Heart of Carlton, easy tram access</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="svcs-wrap" id="services">
+  <div class="svcs-inner">
+    <div class="svcs-top">
+      <div>
+        <div class="a-label"><div class="a-label-bar"></div><span>What We Do</span></div>
+        <h2>Our <em>Services</em></h2>
+      </div>
+      <div class="svcs-note">Consultation included with every service</div>
+    </div>
+    <div class="svcs-grid">
+      <div class="svc-item">
+        <div class="svc-top"><div class="svc-name">Korean Perm</div><div class="svc-price">From AUD $180</div></div>
+        <div class="svc-desc">Soft, natural-looking waves using Korean digital perm techniques. Tailored to your hair length, texture and lifestyle goals.</div>
+        <div class="svc-foot"><span class="svc-tag">Most Popular</span><span class="svc-reviews">179 reviews</span></div>
+      </div>
+      <div class="svc-item">
+        <div class="svc-top"><div class="svc-name">Bleach & Highlights</div><div class="svc-price">From AUD $140</div></div>
+        <div class="svc-desc">Full bleach, balayage, foils and toning. Safe, precise lightening with deep conditioning to keep your hair healthy.</div>
+        <div class="svc-foot"><span class="svc-tag">95 reviews</span><span class="svc-reviews"></span></div>
+      </div>
+      <div class="svc-item">
+        <div class="svc-top"><div class="svc-name">Hair Colour</div><div class="svc-price">From AUD $110</div></div>
+        <div class="svc-desc">Full colour, root touch-ups, Korean-style toning and fashion colours. Rich, long-lasting results with every visit.</div>
+        <div class="svc-foot"><span class="svc-tag">51 reviews</span><span class="svc-reviews"></span></div>
+      </div>
+      <div class="svc-item">
+        <div class="svc-top"><div class="svc-name">Fringe Perm</div><div class="svc-price">From AUD $120</div></div>
+        <div class="svc-desc">Our signature fringe perm for a soft K-beauty inspired look. Detailed consultation to get your exact fringe style right.</div>
+        <div class="svc-foot"><span class="svc-tag">Trending</span><span class="svc-reviews"></span></div>
+      </div>
+      <div class="svc-item">
+        <div class="svc-top"><div class="svc-name">Cut & Style</div><div class="svc-price">From AUD $65</div></div>
+        <div class="svc-desc">Precision cuts for every hair type — Korean-style layers to classic cuts. Blow-dry and styling finish included.</div>
+        <div class="svc-foot"><span class="svc-tag">Everyday Essential</span><span class="svc-reviews"></span></div>
+      </div>
+      <div class="svc-item">
+        <div class="svc-top"><div class="svc-name">Hair Treatment</div><div class="svc-price">From AUD $80</div></div>
+        <div class="svc-desc">Deep repair for bleached or damaged hair. Keratin, Olaplex and nourishing treatments to restore shine and strength.</div>
+        <div class="svc-foot"><span class="svc-tag">Recommended</span><span class="svc-reviews"></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="revs-wrap" id="reviews">
+  <div class="revs-inner">
+    <div class="revs-head">
+      <div class="a-label"><div class="a-label-bar"></div><span>Client Love</span></div>
+      <h2>What Melbourne <em>says</em></h2>
+      <div class="revs-meta">
+        <div class="rev-stars-big">★★★★★</div>
+        <div class="rev-total">4.9 out of 5 · 1,559 Google Reviews</div>
+      </div>
+    </div>
+    <div class="revs-grid">
+      <div class="rev-item big">
+        <div class="rev-q">"</div>
+        <div class="r-stars">★★★★★</div>
+        <p class="rev-text">Had my perm done for the first time with ChoA — she was very detailed and thorough with the consultation. My hair has gone through bleach and keratin and she handled it beautifully. The result was incredible, I couldn't be happier!</p>
+        <div class="rev-author">Celine P</div>
+        <div class="rev-date">Google Review · 1 month ago</div>
+      </div>
+      <div class="rev-item">
+        <div class="rev-q">"</div>
+        <div class="r-stars">★★★★★</div>
+        <p class="rev-text">Shoutout to Jeff for another amazing haircut!! He nailed the look I wanted and made the experience so fun. Comfy salon, great vibes.</p>
+        <div class="rev-author">Happy Client</div>
+        <div class="rev-date">Google Review · 1 year ago</div>
+      </div>
+      <div class="rev-item">
+        <div class="rev-q">"</div>
+        <div class="r-stars">★★★★★</div>
+        <p class="rev-text">Very good service, very good quality products and very kind staff. My hair colour turned out amazing. Highly recommend!</p>
+        <div class="rev-author">Melbourne Local</div>
+        <div class="rev-date">Google Review · Recent</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="book-wrap" id="booking">
+  <div class="book-inner">
+    <div>
+      <div class="a-label"><div class="a-label-bar"></div><span>Get In Touch</span></div>
+      <h2>Book your <em>visit</em></h2>
+      <p class="book-desc">Ready for a transformation? Book via Fresha or send us a message — our friendly team responds quickly.</p>
+      <div class="c-items">
+        <div class="c-item"><div class="c-icon">📍</div><div><div class="c-lbl">Address</div><div class="c-val">259 Queensberry St, Carlton VIC 3053</div></div></div>
+        <div class="c-item"><div class="c-icon">📞</div><div><div class="c-lbl">Phone</div><div class="c-val"><a href="tel:+61449705547">+61 449 705 547</a></div></div></div>
+        <div class="c-item"><div class="c-icon">🕐</div><div><div class="c-lbl">Hours</div><div class="c-val">Mon–Sat: 9am – 7pm</div></div></div>
+        <div class="c-item"><div class="c-icon">💬</div><div><div class="c-lbl">WhatsApp</div><div class="c-val"><a href="https://wa.me/61449705547?text=Hi%20Le%20Ciel!%20I%27d%20love%20to%20book." target="_blank">Chat on WhatsApp →</a></div></div></div>
+      </div>
+      <a href="https://fresha.com" target="_blank" class="fresha-btn">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        Book Online via Fresha
+      </a>
+    </div>
+    <div class="f-card">
+      <h3>Send a <em>Message</em></h3>
+      <p class="f-sub">Fill in below and we'll get back to you shortly to confirm.</p>
+     <form name="contact" method="POST" data-netlify="true">
+
+  <!-- IMPORTANT -->
+  <input type="hidden" name="form-name" value="contact">
+
+  <div class="f-row">
+    <div class="fg">
+      <label>First Name *</label>
+      <input type="text" name="firstName" placeholder="Your name" required>
+    </div>
+    <div class="fg">
+      <label>Last Name *</label>
+      <input type="text" name="lastName" placeholder="Last name" required>
+    </div>
+  </div>
+
+  <div class="fg">
+    <label>Phone *</label>
+    <input type="tel" name="phone" placeholder="+61 4XX XXX XXX" required>
+  </div>
+
+  <div class="fg">
+    <label>Email *</label>
+    <input type="email" name="email" placeholder="your@email.com" required>
+  </div>
+
+  <div class="f-row">
+    <div class="fg">
+      <label>Preferred Date *</label>
+      <input type="date" name="date" required>
+    </div>
+    <div class="fg">
+      <label>Time</label>
+      <select name="time">
+        <option value="">Any time</option>
+        <option>Morning 9am–12pm</option>
+        <option>Afternoon 12pm–4pm</option>
+        <option>Evening 4pm–7pm</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="fg">
+    <label>Service *</label>
+    <select name="service" required>
+      <option value="">Select service</option>
+      <option>Korean Perm</option>
+      <option>Bleach & Highlights</option>
+      <option>Hair Colour</option>
+      <option>Fringe Perm</option>
+      <option>Cut & Style</option>
+      <option>Hair Treatment</option>
+      <option>Not sure — need advice</option>
+    </select>
+  </div>
+
+  <div class="fg">
+    <label>About your hair</label>
+    <textarea name="message" placeholder="Current condition, inspiration, any concerns..."></textarea>
+  </div>
+
+  <button type="submit" class="f-submit">Send Message</button>
+
+  <div class="f-ok">
+    ✓ Message sent! We'll confirm your booking shortly.
+  </div>
+
+</form>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="loc-wrap">
+  <div class="loc-inner">
+    <div>
+      <div class="a-label"><div class="a-label-bar"></div><span>Find Us</span></div>
+      <h2>Visit <em>Carlton</em></h2>
+      <div class="h-list">
+        <div class="h-row hl"><span class="d">Monday – Friday</span><span class="t">9:00 AM – 7:00 PM</span></div>
+        <div class="h-row"><span class="d">Saturday</span><span class="t">9:00 AM – 6:00 PM</span></div>
+        <div class="h-row"><span class="d">Sunday</span><span class="t">Closed</span></div>
+        <div class="h-row"><span class="d">Address</span><span class="t">259 Queensberry St, Carlton</span></div>
+        <div class="h-row"><span class="d">Tram</span><span class="t">Route 1, 8 — Queensberry St</span></div>
+      </div>
+    </div>
+    <div class="map-box">
+
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d113080.38728534899!2d144.8972208859209!3d-37.81330423904398!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad65d3a74be3fe5%3A0x6aafe844ade4cae6!2sLe%20Ciel%20Hair%20Salon!5e1!3m2!1sen!2sin!4v1774426915926!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" onerror="this.style.display='none';document.getElementById('mfb').style.display='flex'"></iframe>
+      <div id="mfb" class="map-fb"><div style="font-size:40px">📍</div><p>259 Queensberry St<br>Carlton VIC 3053</p><a href="https://maps.google.com/?q=259+Queensberry+St+Carlton+VIC+3053" target="_blank" style="color:var(--sage);font-size:13px;font-weight:500">Open in Google Maps →</a></div>
+      <a href="https://maps.google.com/?q=259+Queensberry+St+Carlton+VIC+3053+Australia" target="_blank" class="map-open">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        Open in Google Maps
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft">
+    <div>
+      <div class="f-logo">Le Ciel</div>
+      <p class="f-desc">Carlton's most loved hair salon. 4.9★ rated with 1,559 reviews. Expert perms, colour, bleach and cuts.</p>
+    </div>
+    <div>
+      <div class="f-h">Navigate</div>
+      <ul class="f-links"><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#booking">Book Appointment</a></li></ul>
+    </div>
+    <div>
+      <div class="f-h">Contact</div>
+      <ul class="f-links"><li><a href="tel:+61449705547">+61 449 705 547</a></li><li><a href="#">259 Queensberry St, Carlton</a></li><li><a href="https://fresha.com" target="_blank">Book via Fresha</a></li></ul>
+    </div>
+  </div>
+  <div class="fb">
+    <div class="fc">© 2024 Le Ciel Hair Salon. Carlton, Melbourne.</div>
+    <div class="fs">Hair salon Carlton Melbourne | Korean perm Melbourne | Best hairdresser Carlton</div>
+  </div>
+</footer>
+
+<script>
+function toggleMenu(){const m=document.getElementById('mobMenu'),h=document.getElementById('ham');m.classList.toggle('open');h.classList.toggle('open');document.body.style.overflow=m.classList.contains('open')?'hidden':'';}
+function closeMenu(){document.getElementById('mobMenu').classList.remove('open');document.getElementById('ham').classList.remove('open');document.body.style.overflow='';}
+document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',function(e){const t=document.querySelector(this.getAttribute('href'));if(t){e.preventDefault();closeMenu();window.scrollTo({top:t.getBoundingClientRect().top+window.scrollY-80,behavior:'smooth'});}});});
+window.addEventListener('scroll',()=>document.getElementById('nav').classList.toggle('sc',window.scrollY>60));
+const cur=document.getElementById('cur'),cr=document.getElementById('curR');let mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;});
+(function loop(){cur.style.left=mx+'px';cur.style.top=my+'px';rx+=(mx-rx)*.12;ry+=(my-ry)*.12;cr.style.left=rx+'px';cr.style.top=ry+'px';requestAnimationFrame(loop);})();
+document.querySelectorAll('a,button').forEach(el=>{el.addEventListener('mouseenter',()=>{cr.style.width='54px';cr.style.height='54px';});el.addEventListener('mouseleave',()=>{cr.style.width='34px';cr.style.height='34px';});});
+// function submitF(e){e.preventDefault();document.getElementById('fOk').style.display='block';const b=e.target.querySelector('.f-submit');b.textContent='Message Sent ✓';b.style.background='#1B3A2D';}
+</script>
+</body>
+</html>
